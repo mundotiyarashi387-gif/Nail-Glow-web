@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nail Glow Studio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* Navbar */
+nav {
+  background: black;
+  color: hotpink;
+  text-align: center;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+  url('https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=1200&auto=format&fit=crop&q=60') center/cover no-repeat;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  .direction {
+  background: #ff9800;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 10px;
+  font-weight: bold;
+}
+}
+.hero h1 {
+  line-height: 1.2;
+}
+.hero p {
+  margin: 10px 0;
+  font-size: 18px;
+  font-weight: 800; /* ye bold karega */
+  color: #ff4da6;
+  text-shadow: 0 0 8px rgba(255, 77, 166, 0.7);
+}
+
+
+.buttons a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.call {
+  background: linear-gradient(45deg, #28a745, #5cff9c);
+}
+
+.whatsapp {
+  background: linear-gradient(45deg, #25D366, #7effb2);
+}
+
+.book {
+  background: linear-gradient(45deg, #ff4da6, #ff85c1);
+}
+
+/* Section */
+section {
+  background: linear-gradient(to right, #fff0f5, #ffe6f0);
+}
+
+h2 {
+  color: hotpink;
+  margin-bottom: 20px;
+}
+
+/* Services */
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #f5f5f5;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+.card, .review-card {
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2);
+}
+.work {
+  background: #fff0f5;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.work h2 {
+  color: hotpink;
+  margin-bottom: 20px;
+}
+
+.work img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.work img:hover {
+  transform: scale(1.05);
+}
+/* About */
+.about {
+  background: #fff0f5;
+}
+
+/* Reviews */
+.reviews {
+  background: #f9f9f9;
+}
+
+.review-card {
+  background: white;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  background: black;
+  color: white;
+  padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav> Nail Glow Studio ✨️</nav>
+
+<!-- Hero -->
+<div class="hero">
+  <div>
+    <h1>Glow Like Never Before ✨</h1>
+    <p>Best Nail Art Services in Your City</p>
+
+    <div class="buttons">
+      <a href="tel:8076604224" class="call">📞 Call Now</a>
+      <a href="https://wa.me/918076604224" class="whatsapp">💬 WhatsApp</a>
+      <a href="https://wa.me/918076604224" class="book">📅 Book Now</a>
+      <a href="https://www.google.com/maps?q=Hari+Nagar+Delhi" target="_blank" class="direction">📍 Get Directions</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- Services -->
+<section>
+  <h2>Our Services🦋</h2>
+  <div class="services-container">
+    <div class="card">💅 Nail Art Design</div>
+    <div class="card">✨ Gel Polish</div>
+    <div class="card">💎 Acrylic Nails</div>
+    <div class="card">🌸 Nail Extension</div>
+  </div>
+</section>
+<!-- Our Work Section -->
+<section class="work">
+  <h2>Our Work Place💅</h2>
+  
+  <img src="https://images.unsplash.com/photo-1652869122685-c7792ef56ee2?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8bmFpbCUyMHNhbG9ufGVufDB8fDB8fHww" alt="Nail Work">
+</section>
+
+<!-- About -->
+<section class="about">
+  <h2>About Us💌</h2>
+  <p>
+    Welcome to Nail Glow Studio 🤗  
+    Hum professional nail artists hain jo latest designs aur high-quality products use karke aapko best look dete hain ✨  
+  </p>
+</section>
+
+<!-- Reviews -->
+<section class="reviews">
+  <h2>Customer Reviews✨💙</h2>
+
+  <div class="review-card">
+    ⭐⭐⭐⭐⭐  
+    <p>Amazing nail art! Loved the service 😍</p>
+  </div>
+
+  <div class="review-card">
+    ⭐⭐⭐⭐⭐  
+    <p>Very professional and clean work 💅</p>
+  </div>
+
+  <div class="review-card">
+    ⭐⭐⭐⭐⭐  
+    <p>Best salon experience ever ✨</p>
+  </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+  📍 Hari Nagar <br>
+  📞 8076604224 <br><br>
+  © 2026 Nail Glow Studio
+</footer>
+
+</body>
+</html>
